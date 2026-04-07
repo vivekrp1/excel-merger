@@ -1,0 +1,12 @@
+.DS_Store
+build/
+dist/
+*.spec
+__pycache__/
+venv/
+output/
+data/
+excel-merger
+excel-merger.exe
+*.xlsx
+*.pdf
